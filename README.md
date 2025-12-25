@@ -25,7 +25,7 @@ Clone the repo:
 
 Bash
 
-git clone [https://github.com/YOUR_USERNAME/Financial-Sentiment-Analysis.git](https://github.com/YOUR_USERNAME/Financial-Sentiment-Analysis.git)
+git clone [https://github.com/Tayeebi/Financial-Sentiment-Analysis.git](https://github.com/Tayeebi/Financial-Sentiment-Analysis.git)
 Install libraries:
 
 Bash
