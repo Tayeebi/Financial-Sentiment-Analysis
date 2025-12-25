@@ -1,0 +1,6 @@
+# Python junk
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
